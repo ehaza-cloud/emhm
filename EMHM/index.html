@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Emilio Haza">
+    <meta name="copyright" content="© 2025 Tendencias financieras">
+    <title>EMHM</title>
+
+    <!-- Fuentes y iconos -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald|Open+Sans">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="css/EMHM.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook-official"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-youtube"></i></a>
+            <a href="#"><i class="fa fa-spotify"></i></a>
+        </div>
+        <a href="#" class="search"><i class="fa fa-search"></i></a>
+    </nav>
+
+    <!-- Header principal -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="slide active"></div>
+            <h1> E M H M &nbsp; F I N A N Z A S</h1>
+            <h6 style="background: rgba(170, 20, 20, 0.5);">Explora las tendencias de las <span>finanzas</span> con Emilio Haza</h6>
+            <button onclick="toggleModal('contacto')">CONTACTO</button>
+        </div>
+        <img src="img/logoemhm.png" alt="Ritmos Urbanos portada">
+        <div class="slide">
+            <img src="img/finanzas.jpg" alt="Imagen 2">
+            <div class="hero-content">
+                <h1>Quienes somos</h1>
+                <h6 style="background: rgba(182, 6, 6, 0.5);">Controla tus finanzas de manera correcta</h6>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="img/finanzas2.jpg" alt="Imagen 3">
+            <div class="hero-content">
+                <h1>Conoce las tendencias que te haran tener mucho dinero</h1>
+                <h6 style="background: rgba(179, 5, 5, 0.5);">Conoce lo que te llevara al éxito</h6>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="content">
+        <!-- Blog posts -->
+        <section class="blog">
+            <article>
+                <h3>EMHM: Finanzas exitosas</h3>
+                <h5>Artículo destacado <span>Septiembre 12, 2025</span></h5>
+                <img src="img/finanzas3.jpg" alt="finanzas3">
+                <p>Descubre las nuevas tendencias que te harán ganar mucho dinero además de garantizar un éxito seguro</p>
+                <div class="actions">
+                    <button onclick="likeFunction(this)"><i class="fa fa-thumbs-up"></i> Me gusta</button>
+                    <button onclick="toggleComments('coment1')">Comentarios <span>1</span></button>
+                </div>
+                <div id="coment1" class="comments">
+                    <p>Omar: Estas nuevas tendencias me ayudaron a tener más dinero </p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Bitcoin: de lo desconocido a lo innovador</h3>
+                <h5>Moneda en tendencia <span>Abril 23, 2025</span></h5>
+                <img src="img/finanzas2.jpg" alt="Reguetón">
+                <p>De ser un riesgo total hace muchos años a pasar a ser la moneda digital más cara del mercado dando una inversión casi inmediata</p>
+                <div class="actions">
+                    <button onclick="likeFunction(this)"><i class="fa fa-thumbs-up"></i> Me gusta</button>
+                    <button onclick="toggleComments('coment2')">Comentarios <span>2</span></button>
+                </div>
+                <div id="coment2" class="comments">
+                    <p>Emiliano: Estos tips me ayudaron a sacar capital para mi negocio </p>
+                    <p>Samuel: El buen manejo de las finanzas personales es esencial para tener éxito</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="card">
+
+                <h4>Emilio Haza</h4>
+                <p>Apasionado por la busqueda del éxito y el dinero acompañado por tendencias financieras que te llevan a tener un capital asegurado. </p>
+            </div>
+
+            <div class="card">
+                <h4>Suscríbete</h4>
+                <input type="email" placeholder="Ingresa tu correo">
+                <button onclick="toggleModal('contacto')">Suscribirme</button>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Modal -->
+    <div id="contacto" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleModal('contacto')">&times;</span>
+            <h2>Contacto</h2>
+            <input type="email" placeholder="Ingresa tu correo">
+            <button onclick="toggleModal('contacto')">Enviar</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <button onclick="scrollToTop()"><i class="fa fa-arrow-up"></i> Subir</button>
+        <p>© 2025 EMHM | Creado por Emilio Haza</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/EMHM.js"></script>
+</body>
+
+</html>
